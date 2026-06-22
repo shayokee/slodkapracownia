@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #3f2a22;
+  background: #fff8ef;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at top left, rgba(248, 216, 210, 0.55), transparent 30rem),
+    linear-gradient(180deg, #fff7ec 0%, #fffdf8 48%, #fff7ec 100%);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: #f8d9d9;
+  color: #3f2a22;
+}
+
+@layer components {
+  .section-padding {
+    @apply px-5 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-28;
+  }
+
+  .container-wide {
+    @apply mx-auto max-w-7xl;
+  }
+
+  .eyebrow {
+    @apply text-xs font-bold uppercase tracking-[0.26em] text-rose;
+  }
+
+  .section-title {
+    @apply mt-3 max-w-3xl font-serif text-4xl font-bold leading-[1.04] text-cocoa sm:text-5xl;
+  }
+
+  .section-lead {
+    @apply mt-5 max-w-2xl text-base leading-8 text-chocolate/80 sm:text-lg;
+  }
+
+  .premium-card {
+    @apply rounded-lg border border-chocolate/10 bg-white/85 shadow-card backdrop-blur;
+  }
+
+  .primary-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-cocoa px-6 py-3.5 text-sm font-bold text-white shadow-glow transition hover:-translate-y-0.5 hover:bg-chocolate focus:outline-none focus:ring-4 focus:ring-rose/25;
+  }
+
+  .secondary-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-cocoa/20 bg-white/75 px-6 py-3.5 text-sm font-bold text-cocoa transition hover:-translate-y-0.5 hover:border-gold hover:bg-white focus:outline-none focus:ring-4 focus:ring-gold/20;
+  }
+
+  .field {
+    @apply w-full rounded-lg border border-chocolate/15 bg-white px-4 py-3.5 text-sm text-cocoa outline-none transition placeholder:text-chocolate/40 focus:border-rose focus:ring-4 focus:ring-rose/15;
+  }
+}
